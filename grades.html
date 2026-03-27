@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронная зачетная книжка - РАНХиГС</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-grades">
+    <header class="main-header">
+        <div class="header-center">
+            <a href="personal.html" class="logo"><img src="images/logo.png" alt="Президентская академия"></a>
+            <div class="search-bar">
+                <input type="search" placeholder="Поиск..." class="search-input">
+            </div>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="personal.html">Главная</a>
+                <a href="documents.html">Мои документы</a>
+                <a href="grades.html" class="active">Мое образование</a>
+                <a href="#">Моя Академия</a>
+                <a href="#">Мои финансы</a>
+                <a href="#">Агрегатор ИИ</a>
+                <a href="#">Тех поддержка</a>
+                <a href="#">Опросы и обратная связь</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h1 class="page-title-large">Электронная зачетная книжка</h1>
+            <div class="subtitle-row">
+                <p class="subtitle-hint">Оценки появляются в течение 5 дней с даты аттестации</p>
+                <a href="#" class="error-report-link">Сообщить об ошибке</a>
+            </div>
+            <div class="tab-cards">
+                <a href="#main-info" class="tab-card active">
+                    <img src="images/icon-user.png" alt="" class="tab-card-icon">
+                    <span class="tab-card-text">
+                        <span>Основная</span>
+                        <span>информация</span>
+                    </span>
+                </a>
+                <a href="#disciplines" class="tab-card"><span class="tab-card-text">Дисциплины</span></a>
+                <a href="#coursework" class="tab-card">
+                    <span class="tab-card-text">
+                        <span>Курсовые работы</span>
+                        <span>и ВКР</span>
+                    </span>
+                </a>
+                <a href="#practice" class="tab-card">
+                    <span class="tab-card-text">Практика</span>
+                </a>
+                <a href="#exams" class="tab-card">
+                    <span class="tab-card-text">
+                        <span>Государственные</span>
+                        <span>экзамены</span>
+                    </span>
+                </a>
+                <a href="#debt" class="tab-card">
+                    <span class="tab-card-text">
+                        <span>Академическая</span>
+                        <span>задолженность</span>
+                    </span>
+                </a>
+            </div>
+            <div class="heading-row">
+                <h2 class="page-title-secondary">Основная информация</h2>
+                <div class="avg-grade-block">
+                    <div class="avg-grade-label">
+                        <span>средний</span>
+                        <span>балл</span>
+                    </div>
+                    <div class="avg-grade-circle">4,25</div>
+                </div>
+            </div>
+            <section class="card">
+                <h2>Мои данные</h2>
+                <div class="edu-data-grid">
+                    <div class="data-cell"><span class="data-label">Зачетная книжка №</span><span class="data-value">25028-Г</span></div>
+                    <div class="data-cell"><span class="data-label">Приказ о зачислении</span><span class="data-value">от 21.08.2025 №01-25642</span></div>
+                    <div class="data-cell"><span class="data-label">Структурное подразделение</span><span class="data-value">Сибирский институт управления</span></div>
+                    <div class="data-cell data-cell-empty"></div>
+                    <div class="data-cell"><span class="data-label">Уровень образования</span><span class="data-value">Бакалавр</span></div>
+                    <div class="data-cell"><span class="data-label">Форма обучения</span><span class="data-value">Очная</span></div>
+                    <div class="data-cell"><span class="data-label">Образовательная программа</span><span class="data-value">Современное государственное и муниципальное управление</span></div>
+                    <div class="data-cell"><span class="data-label">Код, направление подготовки (специальность)</span><span class="data-value">38.03.04 Государственное и муниципальное управление</span></div>
+                    <div class="data-cell"><span class="data-label">Курс</span><span class="data-value">1-й курс</span></div>
+                    <div class="data-cell"><span class="data-label">Группа</span><span class="data-value">25110</span></div>
+                    <div class="data-cell"><span class="data-label">Основа обучения</span><span class="data-value">Коммерческое обучение</span></div>
+                    <div class="data-cell data-cell-empty"></div>
+                </div>
+            </section>
+            <section class="card">
+                <h2>Связанные документы</h2>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Дата</th>
+                            <th>Описание</th>
+                            <th>Документ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>21.08.2025</td>
+                            <td>Зачисление на 1-й курс по конкурсу</td>
+                            <td>Приказ о зачислении 01-25642 от 21.08.2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <h2 class="section-heading">Выполнение учебного плана</h2>
+            <section class="card">
+                <div class="table-wrap">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Семестр</th>
+                                <th>Наименование дисциплины</th>
+                                <th>Трудоемкость</th>
+                                <th>Форма аттестации</th>
+                                <th>Итоговая балльная оценка</th>
+                                <th>Оценка ECTS</th>
+                                <th>Оценка</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1-й семестр</td><td>Иностранный язык</td><td>108</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Теория государства и права</td><td>108</td><td>Экзамен</td><td>-</td><td>E</td><td>Удовлетворительно</td></tr>
+                            <tr><td>1-й семестр</td><td>Безопасность жизнедеятельности</td><td>108</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Русский язык и культура речи</td><td>108</td><td>Экзамен</td><td>-</td><td>A</td><td>Отлично</td></tr>
+                            <tr><td>1-й семестр</td><td>Экономическая теория</td><td>72</td><td>Экзамен</td><td>-</td><td>E</td><td>Удовлетворительно</td></tr>
+                            <tr><td>1-й семестр</td><td>История России</td><td>72</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Введение в профессиональную деятельность</td><td>108</td><td>Экзамен</td><td>-</td><td>B</td><td>Отлично</td></tr>
+                            <tr><td>1-й семестр</td><td>Информационные технологии в управлении</td><td>108</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Теория управления</td><td>108</td><td>Экзамен</td><td>-</td><td>B</td><td>Отлично</td></tr>
+                            <tr><td>1-й семестр</td><td>Физическая культура и спорт</td><td>36</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Самоменеджмент</td><td>72</td><td>Зачет с оценкой</td><td>-</td><td>A</td><td>Отлично</td></tr>
+                            <tr><td>1-й семестр</td><td>Элективные дисциплины (модули) по физической культуре и спорту</td><td>-</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Цифровое общество и управление цифровой репутацией</td><td>-</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                            <tr><td>1-й семестр</td><td>Основы российской государственности</td><td>72</td><td>Зачет</td><td>-</td><td>Passed</td><td>Зачтено</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
